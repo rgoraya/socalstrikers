@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloudinary Gallery Test</title>
+    <!-- Font Awesome icons -->
+    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+    <!-- Google fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+    <!-- Cloudinary Gallery CSS -->
+    <link href="css/cloudinary-gallery.css" rel="stylesheet" />
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        .test-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .test-header h1 {
+            color: #212529;
+            font-family: 'Montserrat', sans-serif;
+            margin-bottom: 10px;
+        }
+        .test-header p {
+            color: #6c757d;
+            font-family: 'Roboto Slab', serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-header">
+        <h1>Cloudinary Gallery Test</h1>
+        <p>This page tests the Cloudinary tag-based image gallery functionality.</p>
+        <p><strong>Note:</strong> Make sure your Cloudinary images are tagged with: team, practice, tournament, events</p>
+    </div>
+    
+    <!-- Gallery Container -->
+    <div id="cloudinary-gallery"></div>
+    
+    <!-- Scripts -->
+    <script src="js/cloudinary-config.js"></script>
+    <script src="js/cloudinary-gallery.js"></script>
+    
+    <script>
+        // Initialize gallery manually for testing
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Initializing Cloudinary Gallery...');
+            window.cloudinaryGallery = new CloudinaryGallery('cloudinary-gallery');
+        });
+    </script>
+</body>
+</html>
