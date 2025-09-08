@@ -10937,6 +10937,10 @@ p {
   color: #E66000;
 }
 
+#mainNav.navbar-shrink {
+  background-color: rgba(255, 216, 177, 0.9);
+}
+
 @media (min-width: 992px) {
   #mainNav {
     padding-top: 1.5rem;
@@ -10956,7 +10960,6 @@ p {
   #mainNav.navbar-shrink {
     padding-top: 1rem;
     padding-bottom: 1rem;
-    background-color: rgba(255, 216, 177, 0.5);
   }
   #mainNav.navbar-shrink .navbar-brand {
     font-size: 1.25em;
