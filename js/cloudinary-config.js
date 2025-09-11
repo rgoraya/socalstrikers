@@ -44,6 +44,13 @@ const GALLERY_CONFIG = {
             icon: 'fas fa-users' // Fallback icon if image fails to load
         },
         {
+            tag: 'u17_indoor',
+            title: 'Strikers at U17 Indoor Tournament',
+            description: 'Team photos from U17 Indoor Tournament',
+            thumbnailImage: 'Strikers/U17 indoor/A7407750', // Cloudinary public_id
+            icon: 'fas fa-users' // Fallback icon if image fails to load
+        },
+        {
             tag: 'strikers_arena',
             title: 'Strikers Practice Facility',
             description: 'A look at our training facility',
